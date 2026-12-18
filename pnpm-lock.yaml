@@ -185,6 +185,9 @@ importers:
 
   .:
     dependencies:
+      '@electric-sql/pglite':
+        specifier: ^0.6.3
+        version: 0.6.3
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -215,6 +218,9 @@ importers:
         version: 8.4.4(@types/node@26.6.12)
 
 packages:
+
+  '@electric-sql/pglite@0.6.3':
+    resolution: {integrity: sha512-iTCYXXUbH81ZxLZ2A79/pOSpVfPlP2lzxmWSCKTfvI6C6MoXuouHPl/PJwSPbvdq9YzJX+Vqp0SmsmykrUAYOQ==}
 
   '@oxc-project/types@0.163.0':
     resolution: {integrity: sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w==}
@@ -799,6 +805,8 @@ packages:
         optional: true
 
 snapshots:
+
+  '@electric-sql/pglite@0.6.3': {}
 
   '@oxc-project/types@0.163.0': {}
 
